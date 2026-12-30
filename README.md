@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1901-find-a-peak-element-ii](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1901-find-a-peak-element-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/2747-count-zero-request-servers) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3693-climbing-stairs-ii](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/3693-climbing-stairs-ii) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2063-vowels-of-all-substrings](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/2063-vowels-of-all-substrings) |
 ## Math
 |  |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/0645-set-mismatch) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/2747-count-zero-request-servers) |
 | [3731-find-missing-elements](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/3731-find-missing-elements) |
 ## Sliding Window
@@ -252,4 +255,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/0713-subarray-product-less-than-k) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/krinapardiwala/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
